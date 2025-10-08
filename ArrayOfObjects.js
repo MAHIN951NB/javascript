@@ -25,8 +25,9 @@ console.log(student);
 
 //ANS:
 
+//EX-01:
 for (const gmail of student) {
-    if (gmail.id === `22-427635-2` || gmail.id === `22-xx2xxx-2`) {
+    if (gmail.id === `22-47635-2` || gmail.id === `22-xxxxx-2`) {
         if (gmail.id === `22-47635-2`) {
             console.log(`student name`, gmail.name);
             let generated_gmail = gmail.name + "" + gmail.id + `@gmail.com`;
@@ -45,6 +46,30 @@ for (const gmail of student) {
         break;
     }
 }
+
+//EX-02
+
+const shop =[
+    {type:`phone`,name:`xiaomi`},
+    {type:`phone`,name:`apple`},  
+    {type:`laptop`,name:`hp`}  
+ 
+];
+
+function search(shop,phone){
+    let filter =[];
+    for(const x of shop){
+        if(x.type.toLowerCase().includes(phone.toLowerCase())){
+            filter.push(x.name);
+        }
+    }
+    for(const y of filter){
+        console.log(`Matched Item:`,y);
+    }
+}
+search(shop,`phone`);
+
+
 
 
 
